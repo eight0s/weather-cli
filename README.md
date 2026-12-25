@@ -42,9 +42,9 @@ pip install requests
    - Go to your account dashboard
    - Copy your API key
 
-6. Open `weather.py` and replace the `API_KEY` variable with your own key:
-```python
-API_KEY = "your_api_key_here"
+6. Set your key as the `OPENWEATHERMAP_API_KEY` environment variable before running (never commit your key to the repository):
+```bash
+export OPENWEATHERMAP_API_KEY="your_api_key_here"  # Mac/Linux; on Windows PowerShell use: $env:OPENWEATHERMAP_API_KEY="your_api_key_here"
 ```
 
 ## Usage
